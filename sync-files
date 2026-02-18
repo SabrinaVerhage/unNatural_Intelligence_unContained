@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+
+scp -r "$@" root@unnatural-intelligence.com:app/unNatural_Intelligence/
+
+#for x in * ; do
+
+#    scp -r "$x" "root@unnatural-intelligence.com:app/unNatural_Intelligence/"
+#done
